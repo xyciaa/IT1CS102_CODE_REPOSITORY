@@ -1,0 +1,90 @@
+#menu
+print(' ============================================== ')
+name = input(' Enter Name --> ')
+
+#colors
+PINK = '\033[38;2;219;68;118m' 
+RED = '\033[38;2;220;76;76m'
+BLUE = '\033[38;2;52;120;214m'
+PURPLE = '\033[38;2;142;84;200m' 
+RESET = '\033[0m'
+
+print(' Hello',name, '! Lets learn some python!')
+
+while True: 
+    ans = input(' Are you ready to learn python? (yes/no) - ' ).lower()
+
+    if ans == 'yes':
+        while True:
+            print(' Which python code do you want to learn ? \n \t  ========== MAIN MENU ========== ') 
+            print(' \t\t 1 - print \n \t\t 2 - data types \n \t\t 3 - escape sequence \n \t\t 4 - operations \n \t\t 5 - assignments \n \t\t 6 - EXIT7')
+            print(' \t =============================== ')
+            choice = int(input(' Enter the number of the python code that you want to learn: '))
+    
+            if choice == 1:
+                while True:
+                    print(' \t  =========== PRINT ============ ')
+                    print(' \t\t 1 - DEFINITION \n \t\t 2 - EXAMPLES \n \t\t 3 - TRY \n \t\t 4 - BACK TO MAIN MENU')
+                    print(' \t =============================== ')
+                    pili = int(input(' Choose which one... '))
+
+                    if pili == 1:
+                        print(f'================================{PINK} PRINT {RESET}=================================== ')     
+                        print('• Print is a built-in command (or function) that displays text, numbers, or other information on the screen so the user or programmer can see it• Print can display different types of values, such as strings (text inside quotes) and integers (whole numbers without quotes) ')
+                        print('• When using print we have to remember these steps: \n \t- First is make sure to type "print" in small letters. \n \t- Second is make sure to use open and close parentheses and not bracket. \n \t- Lastly is make sure to use the same qoutes, either \'\' or \"\"  ')
+                        print('=================================================================== ') 
+                 
+
+                    elif pili == 2:
+                        print(' --------------------- {PINK}EXAMPLES OF PRINT{RESET} ----------------------- ')
+                        print(' To print a string(str) we have to use qoutations, it can be (" ") or (\' \') ')
+                        print(" Here's an example: ")
+                        print(' INPUT: print(\'Hello World\') \t OUTPUT: Hello World')
+                        print('\n  When printing a integer(int) we dont have to use any quotation ')
+                        print(" Here's an example: ")
+                        print(' INPUT: print(55) \t OUTPUT: 55 ')
+
+                    elif pili== 3:
+                        while True:
+                            print(' ---------------------------------------------- ')
+                            print(' | Now you try it!                            | ')
+                            pri = input(' | >>> ').strip()
+                            print(' ---------------------------------------------- ')
+                 
+                            if (pri.startswith('print("') and pri.endswith('")')) or (pri.startswith("print('") and pri.endswith("')")) :
+                                user_text = pri[7:-2]
+                                print(' Output:')
+                                print(f'\t {PINK}{user_text}{RESET}')
+                                print(' You did it! Great job printing a string! ')
+                                break  
+
+                            elif pri.startswith('print(') and pri.endswith(')') and pri[6:-1].strip().lstrip('-').isdigit():
+                                user_num = pri[6:-1].strip()
+                                print(' Output:')
+                                print(f'\t {BLUE}{user_num}{RESET}')
+                                print(' You did it! Great job printing an integer! ')
+                                break
+
+                            else:
+                                print(f'{RED}Oops! Make sure to type print("your message") with parentheses and make sure to use the same quotes. Try again!{RESET}')
+
+                    else:
+                        break
+
+                    con = input('\n Do you wish to continue? yes/no - ').lower()
+                    if con == 'yes':
+                        continue
+
+                    else:
+                        print(' See you next time! ')
+                        exit()
+
+            elif choice == 2:
+                while True:
+                    print(' \t  =========== DATA TYPES ============ ')
+                    print(' \t\t 1 - DEFINITION \n \t\t 2 - EXAMPLES \n \t\t 3 - TRY \n \t\t 4 - BACK TO MAIN MENU')
+                    print(' \t =============================== ')
+                    pili = int(input(' Choose which one... '))         
+
+                    if pili == 1:
+                        print(f'==============================
