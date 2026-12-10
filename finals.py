@@ -1,6 +1,6 @@
 #menu
 print(' ============================================== ')
-#name = input(' enter name --> ')
+name = input(' Enter Name --> ').title()
 
 #colors
 PINK = '\033[38;2;219;68;118m' 
@@ -9,57 +9,203 @@ BLUE = '\033[38;2;52;120;214m'
 PURPLE = '\033[38;2;142;84;200m' 
 RESET = '\033[0m'
 
+print(' Hello',name, '! Lets learn some python!')
+
 while True: 
-    ans = input(' Hello, are you ready to learn python? (yes/no) - ' )
+    ans = input(' Are you ready to learn python? (yes/no) - ' ).lower()
 
     if ans == 'yes':
-        print(' Which python code do you want to learn ? ') 
-        print(' 1- print \n 2- data types \n 3- escape sequence \n 4- operations \n 5- assignments ')
-        choice = int(input(' Enter the number of the python code that you want to learn: '))
+        while True:
+            print(' Which python code do you want to learn ? \n \t  ========== MAIN MENU ========== ') 
+            print(' \t\t 1 - print \n \t\t 2 - data types \n \t\t 3 - escape sequence \n \t\t 4 - operations \n \t\t 5 - assignments \n \t\t 6 - EXIT7')
+            print(' \t =============================== ')
+            choice = int(input(' Enter the number of the python code that you want to learn: '))
     
-        if choice == 1:
-            print(' ============================================== ')
-            print(f'• {PINK} print {RESET} is a built-in command (or function) that displays text, numbers, or other information on the screen so the user or programmer can see it. For example, if you want to say "hi" or "hello" you can type: print("hello") or (\'hello\') and the outcome will be: \n {PINK}hello{RESET}')
-            print('• When using print we have to remember these steps: \n - First is make sure to type "print" in small letters. \n - Second is make sure to use open and close parentheses and not bracket. \n - Lastly is make sure to use the same qoutes, either \'\' or \"\"  ')
-            
-            while True: #user will now try 
-                print(' ---------------------------------------------- ')
-                print(' | Now you try it!                            | ')
-                pri = input(' | >>> ').strip()
-                print(' ---------------------------------------------- ')
+            if choice == 1:
+                while True:
+                    print(' \t  =========== PRINT ============ ')
+                    print(' \t\t 1 - DEFINITION \n \t\t 2 - EXAMPLES \n \t\t 3 - TRY \n \t\t 4 - BACK TO MAIN MENU')
+                    print(' \t =============================== ')
+                    pili = int(input(' Choose which one... '))
+
+                    if pili == 1:
+                        print(f'================================ {PINK} PRINT {RESET} =================================== ')     
+                        print('• Print is a built-in command (or function) that displays text, numbers, or other information on the screen so the user or programmer can see it• Print can display different types of values, such as strings (text inside quotes) and integers (whole numbers without quotes) ')
+                        print('• When using print we have to remember these steps: \n \t- First is make sure to type "print" in small letters. \n \t- Second is make sure to use open and close parentheses and not bracket. \n \t- Lastly is make sure to use the same qoutes, either \'\' or \"\"  ')
+                        print('=================================================================== ') 
                  
-                if (pri.startswith('print("') and pri.endswith('")')) or (pri.startswith("print('") and pri.endswith("')")):
-                    user_text = pri[7:-2]
-                    print(' Output:')
-                    print(f'\t {PINK}{user_text}{RESET}')
-                    print(' You did it! Great job! ')
-                    break  
-                else:
-                    print(f'{RED}Oops! Make sure to type print("your message") with parentheses and make sure to use the same quotes. Try again!{RESET}')
 
-            con = input(' Do you wish to continue? yes/no - ').lower()
-            if con == 'yes':
-                continue
+                    elif pili == 2:
+                        print(' --------------------- {PINK}EXAMPLES OF PRINT{RESET} ----------------------- ')
+                        print(' To print a string(str) we have to use qoutations, it can be (" ") or (\' \') ')
+                        print(" Here's an example: ")
+                        print(' INPUT: print(\'Hello World\') \t OUTPUT: Hello World')
+                        print('\n  When printing a integer(int) we dont have to use any quotation ')
+                        print(" Here's an example: ")
+                        print(' INPUT: print(55) \t OUTPUT: 55 ')
+
+                    elif pili== 3:
+                        while True:
+                            print(' ---------------------------------------------- ')
+                            print(' | Now you try it!                            | ')
+                            pri = input(' | >>> ').strip()
+                            print(' ---------------------------------------------- ')
+                 
+                            if (pri.startswith('print("') and pri.endswith('")')) or (pri.startswith("print('") and pri.endswith("')")) :
+                                user_text = pri[7:-2]
+                                print(' Output:')
+                                print(f'\t {PINK}{user_text}{RESET}')
+                                print(' You did it! Great job printing a string! ')
+                                break  
+
+                            elif pri.startswith('print(') and pri.endswith(')') and pri[6:-1].strip().lstrip('-').isdigit():
+                                user_num = pri[6:-1].strip()
+                                print(' Output:')
+                                print(f'\t {BLUE}{user_num}{RESET}')
+                                print(' You did it! Great job printing an integer! ')
+                                break
+
+                            else:
+                                print(f'{RED}Oops! Make sure to type print("your message") with parentheses and make sure to use the same quotes. Try again!{RESET}')
+
+                    else:
+                        break
+
+                    con = input('\n Do you wish to continue? yes/no - ').lower()
+                    if con == 'yes':
+                        continue
+
+                    else:
+                        print(' See you next time! ')
+                        exit()
+
+            elif choice == 2:
+                while True:
+                    print(' \t  =========== DATA TYPES ============ ')
+                    print(' \t\t 1 - DEFINITION \n \t\t 2 - EXAMPLES \n \t\t 3 - TRY \n \t\t 4 - BACK TO MAIN MENU')
+                    print(' \t =============================== ')
+                    pili = int(input(' Choose which one... '))         
+
+                    if pili == 1:
+                        print(f'================================{PINK} DATA TYPES {RESET}=================================== ') 
+                        print(' There are four types of data: \n 1. String(str) \n 2. INTEGER(int) \n 3. FLOAT(float) \n 4. BOOLEAN(bool) ')
+                        print('>>> STRING \n - Text or characters enclosed inside single (' ') or double (" ") quotes, such as "hello" or "123"')
+                        print('>>> INTEGER \n - Whole numbers (positive, negative, or zero) without a decimal point and without quotes, such as 10 or -5')
+                        print('>>> FLOAT \n - Numbers that contain a decimal point, such as 3.14 or -0.5 ')
+                        print('>>> BOOLEAN \n -  Represents one of two logical values: True or False (always written with a capital first letter and no quotes) ')
+
+                    elif pili == 2:
+                        print(f'================================ {PINK} EXAMPLE OF DATA TYPES {RESET} ============================== ')
+                        print('\t\t -----{PINK} STRING {RESET} -----')
+                        print('NOTE: To display the actual value, just remove "type"')
+                        print('|CODE:  name = "mimi" #variable  ')
+                        print('|\tprint(type(name))')
+                        print('|OUTPUT:  <class \'str\'>')
+
+                        print(f'\n\t\t ----- {PINK} INTEGER{RESET} -----')
+                        print('NOTE: To display the actual value, just remove "type"')
+                        print('|CODE:  age = 18 #variable  ')
+                        print('|\tprint(type(age))')
+                        print('|OUTPUT:  <class \'int\'>')
+
+                        print(f'\n\t\t ----- {PINK} BOOLEAN {RESET} -----')
+                        print('NOTE: To display the actual value, just remove "type"')
+                        print('|CODE:  is_student = True #variable  ')
+                        print('|\tprint(type(is_student))')
+                        print('|OUTPUT:  <class \'bool\'>')
+
+                        print(f'\n\t\t ----- {PINK} FLOAT {RESET} -----')
+                        print('NOTE: To display the actual value, just remove "type"')
+                        print('|CODE:  price = 99.9 #variable  ')
+                        print('|\tprint(type(price))')
+                        print('|OUTPUT:  <class \'float\'>')
+
+                    elif pili == 3:
+                        while True:
+                            print(' ---------------------------------------------- ')
+                            print(' | Now you try it! Follow the example format: | ')
+                            print(' | Line 1: variable = value (e.g., age = 19)  | ')
+                            print(' | Line 2: print(type(variable))              | ')
+                            print(' ---------------------------------------------- ')
+                            
+                            line1 = input(' | >>> ').strip()
+                            line2 = input(' | >>> ').strip()
+                            print(' ---------------------------------------------- ')
+
+                            if '=' in line1:
+                                parts = line1.split('=', 1)
+                                var_name = parts[0].strip()
+                                val = parts[1].strip()
+
+                                if var_name.isidentifier() and line2 == f'print(type({var_name}))':
+                                
+                                    if (val.startswith('"') and val.endswith('"') and len(val) >= 2) or (val.startswith("'") and val.endswith("'") and len(val) >= 2):
+                                        print(' Output:')
+                                        print("\t<class 'str'>")
+                                        print(' Great job!You created a String variable!')
+                                        break
+
+                                    elif val == 'True' or val == 'False':
+                                        print(' Output:')
+                                        print("\t<class 'bool'>")
+                                        print(' Great job! You created a Boolean variable!')
+                                        break
+
+                                    elif val.lstrip('-').isdigit():
+                                        print(' Output:')
+                                        print("\t<class 'int'>")
+                                        print(' Great job! You created an Integer variable!')
+                                        break
+
+                                    elif val.count('.') == 1 and val.replace('.', '').lstrip('-').isdigit():
+                                        print(' Output:')
+                                        print("\t<class 'float'>")
+                                        print(' Great job! You created a Float variable!')
+                                        break
+
+                                    else:
+                                        print(f'{RED}Oops! "{val}" is not a valid data type. Remember quotes for strings or capital True/False.{RESET}')
+                                else:
+                                    print(f'{RED}Oops! Make sure your second line is exactly: print(type({var_name})){RESET}')
+                            else:
+                                print(f'{RED}Oops! Line 1 must assign a variable using "=" (example: age = 19). Try again!{RESET}')
+
+
+                    else:
+                        break 
+
+                    con = input('\n Do you wish to continue? yes/no - ').lower()
+                    if con == 'yes':
+                        continue
+
+                    else:
+                        print(' See you next time! ')
+                        exit()   
+            elif choice == 3:
+                while True:
+                    print(f' \t  =========== {PINK} ESCAPE SEQUENCE {RESET} ============ ')
+                    print(' \t\t 1 - DEFINITION \n \t\t 2 - EXAMPLES \n \t\t 3 - TRY \n \t\t 4 - BACK TO MAIN MENU')
+                    print(' \t =============================== ')
+                    pili = int(input(' Choose which one... '))
+
+                    if pili == 1:
+                        print()      
+
+            elif choice == 4:
+                pass
+
+            elif choice == 5:
+                pass
+
+        # elif choice == '2':
+        #     pass
+
+        # elif choice == '2':
+        #     pass
+
             else:
+                print(f'\t {RED} ERROR {RESET}')
                 break
-
-        elif choice == '2':
-            pass
-
-        elif choice == '3':
-            pass
-
-        elif choice == '4':
-            pass
-
-        elif choice == '5':
-            pass
-
-        # elif choice == '2':
-        #     pass
-
-        # elif choice == '2':
-        #     pass
 
 
     else:
