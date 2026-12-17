@@ -16,14 +16,14 @@ while True:
 
     if ans == 'yes':
         while True:
-            print(' Which python code do you want to learn ? \n \t  ========== MAIN MENU ========== ') 
+            print(' Which python code do you want to learn ? \n \t  ========== {PINK} MAIN MENU {RESET} ========== ') 
             print(' \t\t 1 - print \n \t\t 2 - data types \n \t\t 3 - escape sequence \n \t\t 4 - operations \n \t\t 5 - assignments \n \t\t 6 - EXIT7')
             print(' \t =============================== ')
             choice = int(input(' Enter the number of the python code that you want to learn: '))
     
             if choice == 1:
                 while True:
-                    print(' \t  =========== PRINT ============ ')
+                    print(' \t  =========== {PINK} PRINT {RESET} ============ ')
                     print(' \t\t 1 - DEFINITION \n \t\t 2 - EXAMPLES \n \t\t 3 - TRY \n \t\t 4 - BACK TO MAIN MENU')
                     print(' \t =============================== ')
                     pili = int(input(' Choose which one... '))
@@ -36,7 +36,7 @@ while True:
                  
 
                     elif pili == 2:
-                        print(' --------------------- {PINK}EXAMPLES OF PRINT{RESET} ----------------------- ')
+                        print(' --------------------- {PINK} EXAMPLES OF PRINT {RESET} ----------------------- ')
                         print(' To print a string(str) we have to use qoutations, it can be (" ") or (\' \') ')
                         print(" Here's an example: ")
                         print(' INPUT: print(\'Hello World\') \t OUTPUT: Hello World')
@@ -81,13 +81,13 @@ while True:
 
             elif choice == 2:
                 while True:
-                    print(' \t  =========== DATA TYPES ============ ')
+                    print(' \t  =========== {PINK} DATA TYPES {RESET} ============ ')
                     print(' \t\t 1 - DEFINITION \n \t\t 2 - EXAMPLES \n \t\t 3 - TRY \n \t\t 4 - BACK TO MAIN MENU')
                     print(' \t =============================== ')
                     pili = int(input(' Choose which one... '))         
 
                     if pili == 1:
-                        print(f'================================{PINK} DATA TYPES {RESET}=================================== ') 
+                        print(f'================================ {PINK} DATA TYPES {RESET} =================================== ') 
                         print(' There are four types of data: \n 1. String(str) \n 2. INTEGER(int) \n 3. FLOAT(float) \n 4. BOOLEAN(bool) ')
                         print('>>> STRING \n - Text or characters enclosed inside single (' ') or double (" ") quotes, such as "hello" or "123"')
                         print('>>> INTEGER \n - Whole numbers (positive, negative, or zero) without a decimal point and without quotes, such as 10 or -5')
@@ -189,11 +189,59 @@ while True:
                     pili = int(input(' Choose which one... '))
 
                     if pili == 1:
-                        print()      
+                        print(f' \t  =========== {PINK} ESCAPE SEQUENCE {RESET} ============ ')     
+                        print('• In Python, an escape sequence is a special character combination starting with a backslash (\\) \n used inside strings to represent characters that are hard to type or would otherwise break your code, like quotes. ')
+                        print('• \\n (Newline): Moves the cursor to the next line, starting any text after it on a brand new line.')
+                        print('• \\t (Horizontal Tab): Inserts a standard tab space to indent or align text neatly.')
+                        print('• \\r (Carriage Return): Moves the cursor back to the beginning of the current line, overwriting existing text from the start.')
+                        print('• \\\\ (Backslash): Prints a single literal backslash (\\) character without triggering another escape sequence.')
+                        print('• \\b (Backspace): Moves the cursor one character backward, deleting the character immediately before it when printed.')
+                        print('=================================================================== ')
+
+                    elif pili == 2:
+                        print(' ===================== {PINK} EXAMPLES OF ESCAPE SEQUENCE {RESET} =====================')
+                        print(' ORIGINAL TEXT: \"Just go with the flow, everthing will be okay.\" ')
+                        print('\n INPUT: print(\'Just go with the flow, \\n everthing will be okay.\') \n OUTPUT: Just go with the flow, \n everthing will be okay.  # The next phrase moves to the next line')
+                        print('\n INPUT: print(\'Just go with the flow, \\t everthing will be okay.\') \n OUTPUT: Just go with the flow, \t everthing will be okay.  # Adds a tab space between the phrases ')
+                        print('\n INPUT: print(\'Just go with the flow, \\r everthing will be okay.\') \n OUTPUT: Just go with the flow, \r everthing will be okay. # Moves back to the start and overwrites the first part')
+                        print('\n INPUT: print(\'Just go with the flow, \\\\ everthing will be okay.\') \n OUTPUT: Just go with the flow, \\ everthing will be okay. # Prints a single backslash')
+                        print('\n INPUT: print(\'Just go with the flow, \\b everthing will be okay.\') \n OUTPUT: Just go with the flow, \b everthing will be okay. # Deletes the space right before it')
+
+                    elif pili == 3:
+                        print(' ===================== {PINK} TRY ESCAPE SEQUENCE {RESET} ===================== ')
+                        print(' REMEMBER: \\ is different from / \n Type your text with an escape sequence \n')
+                        user_text = input('| INPUT:  ')
+                        users_text = user_text.encode('utf-8').decode('unicode_escape')
+                        print('| OUTPUT: ', users_text)
+                        print('---------------------------------------')
+
+                    else:
+                        break 
+
+                    con = input('\n Do you wish to continue? yes/no - ').lower()
+                    if con == 'yes':
+                        continue
+
+                    else:
+                        print(' See you next time! ')
+                        exit()
 
             elif choice == 4:
-                pass
+                while True:
+                    print(f' \t  =========== {PINK} OPERATIONS {RESET} ============ ')
+                    print(' \t\t 1 - DEFINITION \n \t\t 2 - EXAMPLES \n \t\t 3 - TRY \n \t\t 4 - BACK TO MAIN MENU')
+                    print(' \t =============================== ')
+                    pili = int(input(' Choose which one... '))
 
+                    if pili == 1:
+                        print('• Operations are actions that process values and variables using special symbols or keywords called operators. \nThey allow a program to perform math calculations, compare values, and make logical decisions.')
+                        print('• ARITHMETIC : Performs math calculations \n • (+) Addition : Adds two numbers together  \n • ( - ) Subtraction : Subtracts the right number from the left \n • ( * ) Multiplication : Multiplies two numbers together \n • ( / )Division : Divides the left number by the right and always returns a decimal/float \n • ( // ) Floor Division : Divides and drops the decimal part to return a whole number \n • ( % ) Modulus : Returns only the remainder after division \n • ( * ) Exponentiation : Raises the left number to the power of the right ')
+                        print('• COMPARISON : Compares two values and returns True or False \n • ( == ) Equal to : Checks if two values are equal \n • ( != ) Not equal to : Checks if two values are different \n • ( > ) Greater than : Checks if the left value is larger than the right \n • ( < ) Less than : Checks if the left value is smaller than the right \n • ( >= ) Greater than or equal to : Checks if the left value is larger than or equal to the right \n • ( <= ) Less than or equal to : Checks if the left value is smaller than or equal to the right ')
+                        print('• COMPARISON : Compares two values and returns True or False \n • (==) - Equal to \n • (=!) - Not equal to  \n • \n • \n • \n • \n •')
+                        print('• ')
+                        print('• ')
+                        print('• ')
+                        print('• ')
             elif choice == 5:
                 pass
 
@@ -209,4 +257,5 @@ while True:
 
 
     else:
+        print(' Maybe next time! ')
         break
