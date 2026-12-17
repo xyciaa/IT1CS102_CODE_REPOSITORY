@@ -16,14 +16,14 @@ while True:
 
     if ans == 'yes':
         while True:
-            print(' Which python code do you want to learn ? \n \t  ========== {PINK} MAIN MENU {RESET} ========== ') 
+            print(f' Which python code do you want to learn ? \n \t  ========== {PINK} MAIN MENU {RESET} ========== ') 
             print(' \t\t 1 - print \n \t\t 2 - data types \n \t\t 3 - escape sequence \n \t\t 4 - operations \n \t\t 5 - assignments \n \t\t 6 - EXIT7')
             print(' \t =============================== ')
             choice = int(input(' Enter the number of the python code that you want to learn: '))
     
             if choice == 1:
                 while True:
-                    print(' \t  =========== {PINK} PRINT {RESET} ============ ')
+                    print(f' \t  =========== {PINK} PRINT {RESET} ============ ')
                     print(' \t\t 1 - DEFINITION \n \t\t 2 - EXAMPLES \n \t\t 3 - TRY \n \t\t 4 - BACK TO MAIN MENU')
                     print(' \t =============================== ')
                     pili = int(input(' Choose which one... '))
@@ -36,7 +36,7 @@ while True:
                  
 
                     elif pili == 2:
-                        print(' --------------------- {PINK} EXAMPLES OF PRINT {RESET} ----------------------- ')
+                        print(f' --------------------- {PINK} EXAMPLES OF PRINT {RESET} ----------------------- ')
                         print(' To print a string(str) we have to use qoutations, it can be (" ") or (\' \') ')
                         print(" Here's an example: ")
                         print(' INPUT: print(\'Hello World\') \t OUTPUT: Hello World')
@@ -81,7 +81,7 @@ while True:
 
             elif choice == 2:
                 while True:
-                    print(' \t  =========== {PINK} DATA TYPES {RESET} ============ ')
+                    print(f' \t  =========== {PINK} DATA TYPES {RESET} ============ ')
                     print(' \t\t 1 - DEFINITION \n \t\t 2 - EXAMPLES \n \t\t 3 - TRY \n \t\t 4 - BACK TO MAIN MENU')
                     print(' \t =============================== ')
                     pili = int(input(' Choose which one... '))         
@@ -199,7 +199,7 @@ while True:
                         print('=================================================================== ')
 
                     elif pili == 2:
-                        print(' ===================== {PINK} EXAMPLES OF ESCAPE SEQUENCE {RESET} =====================')
+                        print(f' ===================== {PINK} EXAMPLES OF ESCAPE SEQUENCE {RESET} =====================')
                         print(' ORIGINAL TEXT: \"Just go with the flow, everthing will be okay.\" ')
                         print('\n INPUT: print(\'Just go with the flow, \\n everthing will be okay.\') \n OUTPUT: Just go with the flow, \n everthing will be okay.  # The next phrase moves to the next line')
                         print('\n INPUT: print(\'Just go with the flow, \\t everthing will be okay.\') \n OUTPUT: Just go with the flow, \t everthing will be okay.  # Adds a tab space between the phrases ')
@@ -208,7 +208,7 @@ while True:
                         print('\n INPUT: print(\'Just go with the flow, \\b everthing will be okay.\') \n OUTPUT: Just go with the flow, \b everthing will be okay. # Deletes the space right before it')
 
                     elif pili == 3:
-                        print(' ===================== {PINK} TRY ESCAPE SEQUENCE {RESET} ===================== ')
+                        print(f' ===================== {PINK} TRY ESCAPE SEQUENCE {RESET} ===================== ')
                         print(' REMEMBER: \\ is different from / \n Type your text with an escape sequence \n')
                         user_text = input('| INPUT:  ')
                         users_text = user_text.encode('utf-8').decode('unicode_escape')
@@ -236,12 +236,10 @@ while True:
                     if pili == 1:
                         print('• Operations are actions that process values and variables using special symbols or keywords called operators. \nThey allow a program to perform math calculations, compare values, and make logical decisions.')
                         print('• ARITHMETIC : Performs math calculations \n • (+) Addition : Adds two numbers together  \n • ( - ) Subtraction : Subtracts the right number from the left \n • ( * ) Multiplication : Multiplies two numbers together \n • ( / )Division : Divides the left number by the right and always returns a decimal/float \n • ( // ) Floor Division : Divides and drops the decimal part to return a whole number \n • ( % ) Modulus : Returns only the remainder after division \n • ( * ) Exponentiation : Raises the left number to the power of the right ')
-                        print('• COMPARISON : Compares two values and returns True or False \n • ( == ) Equal to : Checks if two values are equal \n • ( != ) Not equal to : Checks if two values are different \n • ( > ) Greater than : Checks if the left value is larger than the right \n • ( < ) Less than : Checks if the left value is smaller than the right \n • ( >= ) Greater than or equal to : Checks if the left value is larger than or equal to the right \n • ( <= ) Less than or equal to : Checks if the left value is smaller than or equal to the right ')
-                        print('• COMPARISON : Compares two values and returns True or False \n • (==) - Equal to \n • (=!) - Not equal to  \n • \n • \n • \n • \n •')
-                        print('• ')
-                        print('• ')
-                        print('• ')
-                        print('• ')
+                        print('• RELATIONAL : Compares two values and returns True or False \n • ( == ) Equal to : Checks if two values are equal \n • ( != ) Not equal to : Checks if two values are different \n • ( > ) Greater than : Checks if the left value is larger than the right \n • ( < ) Less than : Checks if the left value is smaller than the right \n • ( >= ) Greater than or equal to : Checks if the left value is larger than or equal to the right \n • ( <= ) Less than or equal to : Checks if the left value is smaller than or equal to the right ')
+                        print('• ASSIGNMENT : Giving or storing a value (or task) in a specific place, while logical means following clear reasoning, valid rules, or true/false conditions. \n • (==) - Equal to \n • (=!) - Not equal to  \n • \n • \n • \n • \n •')
+                        print('• LOGICAL : Combines or reverses True/False conditions to make decisions \n • ( and ) Logical and : Checks if both conditions are true.\n  • ( or ) Logical OR : Checks if at least one condition is True \n  • ( not ) Logical NOT : Reverses(negates) the truth value of a single condition ')
+                        
             elif choice == 5:
                 pass
 
