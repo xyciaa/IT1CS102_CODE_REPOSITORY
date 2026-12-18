@@ -19,7 +19,7 @@ while True:
     if ans == 'yes':
         while True:
             print(f'\n Which python code do you want to learn ? \n \t  ========== {PINK} MAIN MENU {RESET} ========== ') 
-            print(' \t\t 1 - Print \n \t\t 2 - Variable and Data Types \n \t\t 3 - Escape sequence \n \t\t 4 - Operations \n \t\t 5 - Conditional \n \t\t 6 - Loop \n \t\t 7 - List \n \t\t 8 - Function 0 - EXIT ')
+            print(' \t\t 1 - Print \n \t\t 2 - Variable and Data Types \n \t\t 3 - Escape sequence \n \t\t 4 - Operations \n \t\t 5 - Conditional \n \t\t 6 - Loop \n \t\t 7 - List \n \t\t 8 - Function \n \t\t 0 - EXIT ')
             print(' \t ================================== ')
             choice = int(input(f' {PURPLE}Enter the number of the python code that you want to learn:{RESET}'))
     
@@ -31,20 +31,19 @@ while True:
                     pili = int(input(f' {PURPLE}Pick an option:{RESET}'))
 
                     if pili == 1:
-                        print(f'===================================== {PINK} PRINT DEFINITION {RESET} ======================================== ')     
-                        print('• Print is a built-in command (or function) that displays text, numbers, or other information \n on the screen so the user or programmer can see it• Print can display different types of values, such as strings (text inside quotes) and integers (whole numbers without quotes) ')
-                        print('• When using print we have to remember these steps: \n \t- First is make sure to type "print" in small letters. \n \t- Second is make sure to use open and close parentheses and not bracket. \n \t- Lastly is make sure to use the same qoutes, either \'\' or \"\"  ')
-                        print('==================================================================================== ') 
+                        print(f'===================================== {PINK} PRINT DEFINITION {RESET} ===================================== ')     
+                        print('• Print is a built-in command (or function) that displays text, numbers, or other information \n on the screen so the user or programmer can see it• Print can display different types of values, \nsuch as strings (text inside quotes) and integers (whole numbers without quotes) ')
+                        print('• When using print we have to remember these steps: \n - First is make sure to type "print" in small letters. \n - Second is make sure to use open and close parentheses and not bracket. \n - Lastly is make sure to use the same qoutes, either \'\' or \"\"  ')
+                        print('================================================================================================================= ') 
                  
-
                     elif pili == 2:
-                        print(f'================================ {PINK} EXAMPLE OF PRINT {RESET} ================================')
+                        print(f'===================================== {PINK} EXAMPLE OF PRINT {RESET} =====================================')
                         print(' To print a string(str) we have to use qoutations, it can be (" ") or (\' \') ')
                         print(" Here's an example: ")
-                        print(' INPUT: print(\'Hello World\') \t OUTPUT: Hello World')
+                        print('\t INPUT: print(\'Hello World\') \t OUTPUT: Hello World')
                         print('\n When printing a integer(int) we dont have to use any quotation ')
                         print(" Here's an example: ")
-                        print(' INPUT: print(55) \t OUTPUT: 55 ')
+                        print('\t INPUT: print(55) \t OUTPUT: 55 ')
 
                     elif pili== 3:
                         while True:
@@ -69,14 +68,12 @@ while True:
 
                             else:
                                 print(f'{RED}Oops! Make sure to type print("your message") with parentheses and make sure to use the same quotes. Try again!{RESET}')
-
                     else:
                         break
 
                     con = input(f'{PURPLE}\n Do you wish to continue? yes/no -{RESET} ').lower()
                     if con == 'yes':
                         continue
-
                     else:
                         print(f' \t --- Thankyou for using my menu! cia(see you) next time! --- ')
                         exit()
@@ -90,7 +87,7 @@ while True:
                     pili = int(input(f'{PURPLE}Pick an option: {RESET}'))         
 
                     if pili == 1:
-                        print(f'================================ {PINK} DATA TYPES DEFINITION {RESET} =================================== ') 
+                        print(f'===================================== {PINK} DATA TYPES DEFINITION {RESET} ===================================== ') 
                         print('• a classification that tells the program what kind of value a piece of data is and what operations you can perform on it. \nThere are four types of data:')
                         print('>>> STRING \n - Text or characters enclosed inside single (' ') or double (" ") quotes, such as "hello" or "123"')
                         print('>>> INTEGER \n - Whole numbers (positive, negative, or zero) without a decimal point and without quotes, such as 10 or -5')
@@ -98,7 +95,7 @@ while True:
                         print('>>> BOOLEAN \n -  Represents one of two logical values: True or False (always written with a capital first letter and no quotes) ')
 
                     elif pili == 2:
-                        print(f'================================ {PINK} EXAMPLE OF DATA TYPES {RESET} ============================== ')
+                        print(f'===================================== {PINK} EXAMPLE OF DATA TYPES {RESET} ===================================== ')
                         print('\t\t ------{PINK} STRING {RESET} ------')
                         print('NOTE: To display the actual value, just remove "type"')
                         print('|CODE:  name = "mimi" #variable  ')
@@ -172,15 +169,12 @@ while True:
                                     print(f'{RED}Oops! Make sure your second line is exactly: print(type({var_name})){RESET}')
                             else:
                                 print(f'{RED}Oops! Line 1 must assign a variable using "=" (example: age = 19). Try again!{RESET}')
-
-
                     else:
                         break 
 
                     con = input(f'{PURPLE}\n Do you wish to continue? yes/no - {RESET}').lower()
                     if con == 'yes':
                         continue
-
                     else:
                         print(f' \t --- Thankyou for using my menu! cia(see you) next time! --- ')
                         exit()
@@ -222,11 +216,9 @@ while True:
 
                     else:
                         break 
-
                     con = input(f'{PURPLE}\n Do you wish to continue? yes/no - {RESET}').lower()
                     if con == 'yes':
                         continue
-
                     else:
                         print(f' \t --- Thankyou for using my menu! cia(see you) next time! --- ')
                         exit()
@@ -267,9 +259,9 @@ while True:
 
                     elif pili == 3:
                         while True:
-                            print(f'================================ {PINK} TRY OPERATIONS {RESET} ================================ ')
+                            print(f'\t ============  {PINK} TRY OPERATIONS {RESET} ============  ')
                             print(' \t\t 1 - ARITHMETIC \n \t\t 2 - RELATIONAL \n \t\t 3 - ASSIGNMENT \n \t\t 4 - LOGICAL \n \t\t 5 - BACK')
-                            print(' \t =========================================== ')
+                            print(' \t ===================================== ')
                             hmm = int(input(f'{PURPLE} Which one do you want to try? {RESET}'))
 
                             if hmm == 1: 
@@ -336,7 +328,6 @@ while True:
                                 else:
                                     print(f' {RED} • /=, //=, %= --> Cannot divide by zero! {RESET}')
 
-
                             elif hmm == 4: 
                                 print(f'-------------------- {PINK} TRY LOGICAL {RESET} --------------------')
                                 age = int(input('| Enter age (e.g. 20): '))
@@ -357,7 +348,6 @@ while True:
                     con = input(f'{PURPLE}\n Do you wish to continue? yes/no - {RESET}').lower()
                     if con == 'yes':
                         continue
-
                     else:
                         print(f' \t --- Thankyou for using my menu! cia(see you) next time! --- ')
                         exit()   
@@ -394,7 +384,6 @@ while True:
                             print(f' \t  =========== {PINK} TRY CONDITIONAL {RESET} ============ ')
 
                             print(' NOTE:')
-                            print(' Write your own Python conditional code below!')
                             print(' (Indent using spaces, and press Enter on a blank line to run)\n')
                             print(' Here is an example of what you can type:\n   age = 18')
                             print('   if age >= 18:')
@@ -434,7 +423,6 @@ while True:
                             again = input(f'\n{PURPLE} Do you want to try coding another conditional? (yes/no): {RESET}').lower()
                             if again != 'yes':
                                 break
-
                     else:
                         break
                     
@@ -566,47 +554,243 @@ while True:
                     con = input(f'{PURPLE}\n Do you wish to continue? yes/no - {RESET}').lower()
                     if con == 'yes':
                         continue
-
                     else:
                         print(f' \t --- Thankyou for using my menu! cia(see you) next time! --- ')
                         exit()
 
             elif choice == 7:
                 while True:
-                    print(f' \t ================================ {PINK} LIST {RESET} ================================ ')
+                    print(f' \t =========== {PINK} LIST {RESET} =========== ')
                     print(' \t\t 1 - DEFINITION \n \t\t 2 - EXAMPLES \n \t\t 3 - TRY \n \t\t 4 - BACK TO MAIN MENU')
                     print(' \t ================================== ')
                     pili = int(input(f'{PURPLE}Pick an option: {RESET}'))
 
                     if pili == 1:
-                        print(f' \t  =========== {PINK} LIST DEFINITION {RESET} ============ ')
-
+                        print(f'===================================== {PINK} LIST DEFINITION {RESET} ===================================== ')
+                        print('• A list is a built-in collection used to store multiple items in a single variable.')
+                        print('• Lists are written inside square brackets [ ] with items separated by commas.')
+                        print(' >>> Ordered : Items keep a set position and are accessed using an index starting at 0.')
+                        print(' >>> Changeable (Mutable) : You can add, update, or remove items after creating the list.')
+                        print(' >>> Flexible : A list allows duplicate values and can hold mixed data types (strings, integers, floats, booleans).\n')
+                        print(' \t ---------- LIST METHODS ----------')
+                        print('• append(item)         : Adds a new item to the very end of the list.')
+                        print('• insert(index, item)  : Inserts a new item at a specific index position.')
+                        print('• remove(item)         : Deletes the first matching value from the list.')
+                        print('• pop(index)           : Removes and returns the item at a given index (removes the last item if empty).')
+                        print('• clear()              : Empties all items from the list.')
+                        print('• sort()               : Arranges the list items in ascending order.')
+                        print('=========================================================================================================== ')
 
                     elif pili == 2:
-                        pass
+                        print(f'===================================== {PINK} LIST EXAMPLES {RESET} =====================================')
+                        print('fruits = ["apple", "banana", "cherry"]')
+                        print('print(fruits)      # Output: [\'apple\', \'banana\', \'cherry\']')
+                        print('print(fruits[0])   # Output: apple (first item)\n')
+
+                        print('# Changing and adding items:')
+                        print('fruits[1] = "mango"')
+                        print('fruits.append("orange")')
+                        print('print(fruits)      # Output: [\'apple\', \'mango\', \'cherry\', \'orange\']\n')
+
+                        print('# Removing an item:')
+                        print('fruits.remove("apple")')
+                        print('print(fruits)      # Output: [\'mango\', \'cherry\', \'orange\']')
+                        print('=========================================================================================================== ')
 
                     elif pili == 3:
-                        pass
+                        while True:
+                            print(f'================================ {PINK} TRY LIST {RESET} ================================')
+                            print(' NOTE:')
+                            print(' Indent using spaces, and press Enter on a blank line to run\n')
+                            print('  Here is an example of what you can type:')
+                            print('   fruits = ["apple", "banana"]')
+                            print('   fruits.append("mango")')
+                            print('   print(fruits)')
 
+                            lines = []
+                            print('-----------------------------')
+                            while True:
+                                line = input('| >>> ')
+                                if line.strip() == '':
+                                    break
+                                if line.startswith('>>> '):
+                                    line = line[4:]
+                                lines.append(line)
+
+                            if not lines:
+                                print(f'{RED} You didn\'t type any code! Make sure to type your code before pressing Enter.{RESET}')
+                                continue
+
+                            user_code = '\n'.join(lines)
+                            output_buffer = io.StringIO()
+
+                            print('\n| OUTPUT:')
+                            try:
+                                with contextlib.redirect_stdout(output_buffer):
+                                    exec(user_code, {})
+                                result = output_buffer.getvalue()
+                                if result:
+                                    print(result, end='')
+                                    print('-----------------------------')
+                                else:
+                                    print(' (Code ran successfully, but nothing was printed!)')
+                            except Exception as e:
+                                print(f'{RED} Error in your code: {e}{RESET}')
+
+                            again = input('\n Do you want to try coding another list? (yes/no): ').lower()
+                            if again != 'yes':
+                                break
                     else:
-                        break
-                    
-                    con = input(f'{PURPLE}\n Do you wish to continue? yes/no - {RESET}').lower()
+                        break                                                                                                                                                                                                              
+                    con = input(f'{PURPLE}\nDo you wish to continue? yes/no - {RESET}').lower()
                     if con == 'yes':
                         continue
-
                     else:
                        print(f' \t --- Thankyou for using my menu! cia(see you) next time! --- ')
                        exit()
                        
             elif choice == 8:
-                pass
+                while True:
+                    print(f' \t =========== {PINK} FUNCTIONS {RESET} =========== ')
+                    print(' \t\t 1 - DEFINITION \n \t\t 2 - EXAMPLES \n \t\t 3 - TRY \n \t\t 4 - BACK TO MAIN MENU')
+                    print(' \t ================================== ')
+                    pili = int(input(f'{PURPLE}Pick an option: {RESET}'))
 
+                    if pili == 1:
+                        print(f'===================================== {PINK} FUNCTION DEFINITION {RESET} ===================================== ')
+                        print('• A function is a reusable block of code that runs only when called.')
+                        print('• Defined using the def keyword followed by a name, parentheses (), and a colon :')
+                        print('• Parameters accept input values when called, and return sends a value back.')
+                        print('• Functions help keep your code clean, organized, and free of repetition.')
+                        print('=========================================================================================================== ')
+
+                    elif pili == 2:
+                        print(f'===================================== {PINK} FUNCTION EXAMPLES {RESET} ===================================== ')
+                        print('CODE: \n')
+                        print('''def taga_triangle(number):
+                        for x in range(number, 0, -1):
+                            for y in range(1, x + 1):
+                                print(y, end=' ')
+                            print()
+
+                    def get_sum(x, y):
+                        return x + y
+
+                    def box(size):
+                        for x in range(size + 1):
+                            for y in range(size + 1):
+                                if y == 0 or x == 0 or x == size or y == size:
+                                    print('*', end=' ')
+                                else:
+                                    print(' ', end=' ')
+                            print()
+
+                    def my_factorial(number):
+                        fact = 1
+                        for x in range(number, 0, -1):
+                            fact *= x
+                        return fact
+
+                    print(my_factorial(4))
+                    taga_triangle(3)
+                    taga_triangle(5)
+                    box(5)
+                    print(get_sum(30, 2))
+                    print(get_sum(30, 2) * 10)''')
+
+                        print(f'\n{PINK}OUTPUT:{RESET}')
+
+                        def taga_triangle(number):
+                            for x in range(number, 0, -1):
+                                for y in range(1, x + 1):
+                                    print(y, end=' ')
+                                print()
+
+                        def get_sum(x, y):
+                            return x + y
+
+                        def box(size):
+                            for x in range(size + 1):
+                                for y in range(size + 1):
+                                    if y == 0 or x == 0 or x == size or y == size:
+                                        print('*', end=' ')
+                                    else:
+                                        print(' ', end=' ')
+                                print()
+
+                        def my_factorial(number):
+                            fact = 1
+                            for x in range(number, 0, -1):
+                                fact *= x
+                            return fact
+
+                        print(my_factorial(4))
+                        taga_triangle(3)
+                        taga_triangle(5)
+                        box(5)
+                        print(get_sum(30, 2))
+                        print(get_sum(30, 2) * 10)
+
+                    elif pili == 3:
+                        while True:
+                            print(f'===================================== {PINK} TRY FUNCTION {RESET} ===================================== ')
+                            print(' Write and call your own Python function below!')
+                            print(' (Indent using spaces, and press Enter on a blank line to run)\n')
+
+                            print(' Here is an example of what you can type:')
+                            print('   def greet(name):')
+                            print('       print("Hello,", name)')
+                            print('   greet("Mimi")')
+
+                            lines = []
+                            print('-----------------------------')
+                            while True:
+                                line = input('| >>> ')
+                                if line.strip() == '':
+                                    break
+                                if line.startswith('>>> '):
+                                    line = line[4:]
+                                lines.append(line)
+
+                            if not lines:
+                                print(f'{RED} You didn\'t type any code! Make sure to type your code before pressing Enter.{RESET}')
+                                continue
+
+                            user_code = '\n'.join(lines)
+                            output_buffer = io.StringIO()
+
+                            print('\n| OUTPUT:')
+                            try:
+                                with contextlib.redirect_stdout(output_buffer):
+                                    exec(user_code, {})
+                                result = output_buffer.getvalue()
+                                if result:
+                                    print(result, end='')
+                                    print('-----------------------------')
+                                else:
+                                    print(' (Code ran successfully, but nothing was printed!)')
+                            except Exception as e:
+                                print(f'{RED} Error in your code: {e}{RESET}')
+
+                            again = input('\n Do you want to try coding another function? (yes/no): ').lower()
+                            if again != 'yes':
+                                break
+
+                    else:
+                        break
+
+                    con = input(f'{PURPLE}\nDo you wish to continue? yes/no - {RESET}').lower()
+                    if con == 'yes':
+                        continue
+                    else:
+                       print(f' \t --- Thankyou for using my menu! cia(see you) next time! --- ')
+                       exit()
+            elif choice == 0:
+                print(' --- EXIT MENU --- ')
+                exit()
             else:
                 print(f'\t {RED} ERROR {RESET}')
                 exit()
-
-
     else:
         print('\t --- Comeback Whenever your ready ^-^ --- ')
         exit()
